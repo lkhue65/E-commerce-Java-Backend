@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Java E-commerce Backend System
 
 This project is a scalable and test-driven e-commerce backend system written in **Java**, and uses technologies such as **Spring Boot**, **JPA/Hibernate**, **PostgreSQL**, **RabbitMQ**, and **Redis**.
